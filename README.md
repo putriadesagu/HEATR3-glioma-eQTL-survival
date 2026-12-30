@@ -5,9 +5,9 @@ R code for the study:
 > **Expression of the germline glioma risk gene HEATR3 tracks molecular class and explains its apparent prognostic value in diffuse glioma.**
 > Saputri A, Dwianingsih EK. *[Journal, year, DOI — to be added after publication]*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24468649.svg)](https://doi.org/10.5281/zenodo.24468649)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24468649.svg)](https://doi.org/10.5281/zenodo.25795065)
 
-Zenodo archive: https://doi.org/10.5281/zenodo.24468649
+Zenodo archive: https://doi.org/10.5281/zenodo.25795065
 
 Repository: https://github.com/putriadesagu/HEATR3-glioma-eQTL-survival
 
